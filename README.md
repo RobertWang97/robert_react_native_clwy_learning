@@ -19,12 +19,14 @@ React Native + Expo 演示项目。
 ## 安装步骤
 
 1. 克隆仓库：
+
    ```bash
    git clone <your-repo-url>
-   cd robert-demo
+   cd robert-clwy-app
    ```
 
 2. 安装依赖：
+
    ```bash
    npm install
    # 或者
@@ -36,7 +38,7 @@ React Native + Expo 演示项目。
    ```bash
    cp .env.example .env
    ```
-   *注意：如果在 Android 模拟器运行，API 地址可能需要设置为 `http://10.0.2.2:3000`；真机调试请使用局域网 IP。*
+   _注意：如果在 Android 模拟器运行，API 地址可能需要设置为 `http://10.0.2.2:3000`；真机调试请使用局域网 IP。_
 
 ## 运行项目
 
